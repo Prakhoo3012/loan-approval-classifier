@@ -1,0 +1,23 @@
+{
+  "final_model": "LightGBM (tuned)",
+  "threshold": 0.5,
+  "test_accuracy": 0.9375,
+  "test_precision": 0.8891,
+  "test_recall": 0.8215,
+  "test_f1": 0.854,
+  "test_roc_auc": 0.9792,
+  "test_pr_auc": 0.9436,
+  "test_accuracy_at_0.5": 0.9375,
+  "confusion_matrix": [
+    [
+      6794,
+      205
+    ],
+    [
+      357,
+      1643
+    ]
+  ],
+  "n_train": 35994,
+  "n_test": 8999
+}
